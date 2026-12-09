@@ -3,6 +3,7 @@
 """
 icebergsound
 ~~~~~~~~~~~~~~~~~~
+Used for special sea ice experiment.
 Modified version of full_fov_twofsound with additional frequencies to cycle through.
 The mode transmits with a pre-calculated phase progression across the array which illuminates
 the full FOV, and receives on all antennas. Six frequencies are used, switching every integration time.
